@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-17'
+generated_at: '2026-12-18'
 routes:
 - from: Valence TGV
   to: Angers Saint-Laud
@@ -1168,6 +1168,10 @@ routes:
     departure: '17:43'
     arrival: '22:30'
     duration: 287
+  - date: '2027-01-16'
+    departure: '17:43'
+    arrival: '22:30'
+    duration: 287
 - from: Valence TGV
   to: Nantes
   connections:
@@ -2332,6 +2336,10 @@ routes:
     arrival: '23:11'
     duration: 328
   - date: '2027-01-15'
+    departure: '17:43'
+    arrival: '23:11'
+    duration: 328
+  - date: '2027-01-16'
     departure: '17:43'
     arrival: '23:11'
     duration: 328
@@ -3650,6 +3658,10 @@ routes:
     departure: '05:29'
     arrival: '10:15'
     duration: 286
+  - date: '2027-01-17'
+    departure: '07:52'
+    arrival: '12:33'
+    duration: 281
 - from: Nantes
   to: Valence TGV
   connections:
@@ -4965,3 +4977,7 @@ routes:
     departure: '04:50'
     arrival: '10:15'
     duration: 325
+  - date: '2027-01-17'
+    departure: '07:12'
+    arrival: '12:33'
+    duration: 321
